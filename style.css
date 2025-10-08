@@ -1,0 +1,572 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rochester&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+body {
+    background-color: #191c21;
+    color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Cormorant Garamond", sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+
+main {
+    padding: 30px 50px;
+}
+
+.decorHeading {
+    width: fit-content;
+    font-family: "League Gothic", sans-serif;
+    font-size: 120px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    position: relative;
+    letter-spacing: -4px;
+}
+
+.decorHeading span {
+    font-family: "Rochester", cursive;
+    position: absolute;
+    right: -60px;
+    bottom: -85px;
+    font-size: 130px;
+    font-weight: 700;
+    font-style: italic;
+    color: burlywood;
+    letter-spacing: 0;
+}
+
+
+.decorMain {
+    display: flex;
+    justify-content: space-between;
+}
+
+.decorMainLeft {
+    width: 23%;
+    height: fit-content;
+    border: 1px solid #3f3f3f;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+.decorMainLeft h3 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.decorMainLeft ol {
+    padding-left: 20px;
+}
+
+.decorMainLeft ol li {
+    font-size: 18px;
+    margin-bottom: 20px;
+    list-style: auto;
+}
+
+.decorMainLeft ol li strong {
+    font-size: 20px;
+}
+
+
+
+
+
+.decorMainCenter {
+    width: calc(50% - 30px);
+}
+
+.decorMainImgup {
+    width: 100%;
+    height: 500px;
+    border: 1px solid #3f3f3f;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+.decorImgupContent {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .decorImgupContent button {
+    padding: 18px 45px;
+    background-color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    color: #000000;
+    border: none;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: .1s;
+} */
+.decorImgupContent label {
+    padding: 18px 45px;
+    background-color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    color: #000000;
+    border: none;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: .1s;
+}
+
+/* .decorImgupContent button:active {
+    background-color: #b3b3b3;
+} */
+.decorImgupContent label:active {
+    background-color: #b3b3b3;
+}
+
+/* .decorImgupContent button img {
+    width: 25px;
+    margin-right: 10px;
+} */
+.decorImgupContent label img {
+    width: 25px;
+    margin-right: 10px;
+}
+
+.decorImgupContent p {
+    max-width: 85%;
+    margin: 0 auto;
+    font-size: 30px;
+    text-align: center;
+}
+
+.decorImgSel {
+    width: 100%;
+}
+
+.decorImgSel h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.decorImgSelImgWrap {
+    width: 100%;
+    display: flex;
+    column-gap: 20px;
+    overflow-x: auto;
+    overflow-y: clip;
+    padding-bottom: 30px;
+}
+
+.decorImgSelSingle {
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex: 0 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.decorImgSelSingle img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.decorImgSelSingleOverlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.decorImgSelSingleOverlay img {
+    width: 30px;
+    height: 30px;
+    filter: invert(1);
+}
+
+
+
+
+.decorMainImgup canvas {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+
+
+
+
+.decorMainRight {
+    width: 23%;
+    /* padding: 25px 0; */
+}
+
+.decorMainRight h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+
+.decorMainRight ul li {
+    display: flex;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.decorMainRight ul li:last-child {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #3f3f3f;
+}
+
+.decorSelectedLeft {
+    width: calc(100% - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 10px;
+}
+
+.decorSelectedImg {
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    border: 1px solid #3f3f3f;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.decorSelectedImg img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.decorSelectedLeft p {
+    width: calc(100% - 60px);
+    font-size: 14px;
+}
+
+
+
+.decorSelectedPrice {
+    width: 90px;
+    text-align: end;
+    font-size: 18px;
+}
+
+.decorSelectedPrice span {
+    font-size: 14px;
+    font-family: "Cormorant Garamond", sans-serif;
+}
+
+
+
+.finalPrice {
+    display: flex;
+    justify-content: space-between;
+}
+
+.finalPrice p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.finalPrice h4 {
+    font-size: 20px;
+}
+
+.finalPrice h4 span {
+    font-size: 16px;
+    font-family: "Cormorant Garamond", sans-serif;
+}
+
+
+
+
+.finalCartBtn {
+    width: 100%;
+    height: 45px;
+    background-color: #b08f48;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    margin-top: 40px;
+    transition: .3s;
+}
+
+.finalCartBtn:hover {
+    background-color: #756032;
+    ;
+}
+
+.finalCartBtn:active {
+    background-color: #584825;
+    ;
+}
+
+
+
+
+
+
+.submitBtn {
+    padding: 20px 80px;
+    background-color: #b08f48;
+    border-radius: 50px;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    /* display: block; */
+    margin: 0 auto;
+    margin-top: 40px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.submitBtn:hover {
+    background-color: #756032;
+}
+
+.submitBtn:active {
+    background-color: #584825;
+}
+
+
+
+
+
+
+
+
+
+.loadingScreen {
+    width: 100vw;
+    height: 100vh;
+    /* display: flex; */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px);
+}
+
+.loadingScreen h2 {
+    font-size: 55px;
+    font-weight: 400;
+    margin-bottom: 25px;
+    font-family: "League Gothic", sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+.downloadModalWrap {
+    width: 100vw;
+    height: 100vh;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    padding: 50px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px);
+    overflow-y: auto;
+    overflow-x: clip;
+}
+
+
+
+
+.downloadModal {
+    width: 90%;
+    max-width: 700px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.modalTop {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    border-bottom: 1px solid #d8d8d8;
+    position: relative;
+}
+
+.modalTop p {
+    color: #000000;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 44px;
+    font-weight: 400;
+    /* letter-spacing: 0.06em; */
+    font-family: "League Gothic", sans-serif;
+}
+
+.modalTop button {
+    padding: 10px;
+    border: 1px solid #a3a3a3;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.modalTop img {
+    width: 20px;
+    transition: .3s;
+    filter: invert(0);
+}
+
+.modalTop button:hover {
+    background-color: red;
+    border-color: red;
+}
+
+.modalTop button:hover img {
+    filter: invert(1);
+}
+
+
+.modalCon {
+    width: 100%;
+    padding: 20px;
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.modalConImg {
+    width: 100%;
+    aspect-ratio: 4/4;
+    border: 1px solid #a3a3a3;
+    border-radius: 8px;
+}
+.modalConImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.modalAct {
+    width: 100%;
+    padding: 20px;
+}
+
+.modalAct button {
+    width: 100%;
+    height: 55px;
+    background-color: green;
+    color: #ffffff;
+    font-size: 18px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.modalAct button:hover {
+    background-color: #ffffff;
+    border-color: #000000;
+    color: #000000;
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1500px) {
+    .decorMainLeft, .decorMainRight {
+        width: 25%;
+    }
+    .decorMainLeft h3 {
+        font-size: 35px;
+    }
+    .decorMainLeft ol li {
+        font-size: 15px;
+    }
+
+    .decorMainImgup {
+        height: 450px;
+    }
+}
+
+
+@media (max-width: 1300px) {
+    .decorHeading {
+        font-size: 100px;
+        margin-bottom: 80px;
+    }
+    .decorHeading span {
+        font-size: 110px;
+    }
+}

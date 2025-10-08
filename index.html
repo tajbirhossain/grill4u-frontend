@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1 class="decorHeading">DESIGN YOUR <span>Dream</span></h1>
+        <div class="decorMain">
+            <div class="decorMainLeft">
+                <h3>Manual For Using The Tool</h3>
+                <ol>
+                    <li><strong>Upload Your Space</strong> – Start by uploading a photo of your backyard or terrace.
+                    </li>
+                    <li><strong>Choose Items</strong> – Select one or more kitchen items from the bottom panel.</li>
+                    <li><strong>Arrange Freely</strong> – Drag, move, and resize the items on the canvas to fit your
+                        vision.</li>
+                    <li><strong>Adjust with AI</strong> – Click <strong>Adjust</strong> and our AI will automatically
+                        match the kitchen items with your backyard or terrace for a realistic preview.</li>
+                </ol>
+            </div>
+            <div class="decorMainCenter">
+                <div class="decorMainImgup">
+                    <div class="decorImgupContent">
+                        <!-- <button>
+                            <img src="/images/upload.png" alt="">
+                            Upload Image
+                        </button> -->
+                        <label for="image">
+                            <input type="file" name="image" id="image" accept="image/*" style="display:none;" />
+                            <img src="/images/upload.png" />
+                            Upload Image
+                        </label>
+                        <p>Upload an Image of Your Backyard or Terrace</p>
+                    </div>
+                    <canvas></canvas>
+                </div>
+                <div class="decorImgSel" style="display: none;">
+                    <h3>Select Your Favorite Kitchen Items</h3>
+                    <div class="decorImgSelImgWrap">
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k1.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k2.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k3.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k4.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k1.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k2.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k3.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k4.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k1.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k2.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k3.png" alt="" class="decorItemImg">
+                        </div>
+                        <div class="decorImgSelSingle">
+                            <img src="/images/k4.png" alt="" class="decorItemImg">
+                        </div>
+                    </div>
+                </div>
+                <button class="submitBtn" style="display: none;">Adjust</button>
+            </div>
+            <div class="decorMainRight">
+                <h2>Selected Items</h2>
+                <ul>
+                    <li>
+                        <div class="decorSelectedLeft">
+                            <div class="decorSelectedImg">
+                                <img src="/images/item1.png" alt="">
+                            </div>
+                            <p>Char-Broil Performance POWER EDITION 3</p>
+                        </div>
+                        <h4 class="decorSelectedPrice">299 999 <span>FT</span></h4>
+                    </li>
+                    <li>
+                        <div class="decorSelectedLeft">
+                            <div class="decorSelectedImg">
+                                <img src="/images/item2.png" alt="">
+                            </div>
+                            <p>Char-Broil EVOLVE® Gas</p>
+                        </div>
+                        <h4 class="decorSelectedPrice">389 999 <span>FT</span></h4>
+                    </li>
+                    <li>
+                        <div class="decorSelectedLeft">
+                            <div class="decorSelectedImg">
+                                <img src="/images/item3.png" alt="">
+                            </div>
+                            <p>Char-Broil Versa-Tile grill</p>
+                        </div>
+                        <h4 class="decorSelectedPrice">239 999 <span>FT</span></h4>
+                    </li>
+                </ul>
+                <div class="finalPrice">
+                    <p>Total</p>
+                    <h4>299 999 <span>FT</span></h4>
+                </div>
+                <button class="finalCartBtn">Add to cart</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="loadingScreen" style="display: none;">
+        <h2>We're Processing Your Image</h2>
+        <img src="/images/Loading.gif" alt="">
+    </div>
+
+    <div class="downloadModalWrap" style="display: none;">
+        <div class="downloadModal">
+            <div class="modalTop">
+                <p>Preview</p>
+                <button>
+                    <img src="/images/close.png" alt="">
+                </button>
+            </div>
+            <div class="modalCon">
+                <div class="modalConImg">
+                    <img src="" alt="">
+                </div>
+            </div>
+            <div class="modalAct">
+                <button>DOWNLOAD</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"
+        integrity="sha512-CeIsOAsgJnmevfCi2C7Zsyy6bQKi43utIjdA87Q0ZY84oDqnI0uwfM9+bKiIkI75lUeI00WG/+uJzOmuHlesMA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js" type="module" defer></script>
+</body>
+
+</html>
